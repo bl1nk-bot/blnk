@@ -1,0 +1,24 @@
+TODO.md
+  h_8d250db683f32f 19-31
+build.rs
+  h_8d250db683f32f 1-4,24,38-57
+src/main.rs
+  h_8d250db683f32f 149-155,179-185,272-278,333-339,345-366,376,380
+src/signaling/orchestration.rs
+  h_8d250db683f32f 26,327-396,406-413,415-418,422,424,453-459,463-469,472-478,480-486,489-502,508,520-521,523-552
+src/telemetry/braintrust.rs
+  h_8d250db683f32f 269-330,348-349,360-370,406-412
+src/vault.rs
+  h_8d250db683f32f 30,40-44,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "48ff8c888b5e30ee111a61cbf97bd6b29a7d502a",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
