@@ -1,0 +1,72 @@
+crates/blnk-tui/Cargo.toml
+  h_8d250db683f32f 1-109
+crates/blnk-tui/src/bin/md-events.rs
+  h_8d250db683f32f 1-3
+crates/blnk-tui/src/color.rs
+  h_8d250db683f32f 1-119
+crates/blnk-tui/src/keyboard_modes.rs
+  h_8d250db683f32f 1-38
+crates/blnk-tui/src/lib.rs
+  h_8d250db683f32f 1-14
+crates/blnk-tui/src/main.rs
+  h_8d250db683f32f 1-3
+crates/blnk-tui/src/notifications.rs
+  h_8d250db683f32f 1-60
+crates/blnk-tui/src/pets.rs
+  h_8d250db683f32f 1-40
+crates/blnk-tui/src/proto.rs
+  h_8d250db683f32f 1-56
+crates/blnk-tui/src/render/line_utils.rs
+  h_8d250db683f32f 1-16
+crates/blnk-tui/src/render/markdown.rs
+  h_8d250db683f32f 1-62
+crates/blnk-tui/src/render/mod.rs
+  h_8d250db683f32f 1-3
+crates/blnk-tui/src/render/records.rs
+  h_8d250db683f32f 1-305
+crates/blnk-tui/src/shimmer.rs
+  h_8d250db683f32f 1-82
+crates/blnk-tui/src/terminal_hyperlinks.rs
+  h_8d250db683f32f 1-63
+crates/blnk-tui/src/terminal_palette.rs
+  h_8d250db683f32f 1-100
+crates/blnk-tui/src/tui.rs
+  h_8d250db683f32f 1-148
+crates/blnk-tui/src/width.rs
+  h_8d250db683f32f 1-74
+crates/blnk-tui/src/windows_console.rs
+  h_8d250db683f32f 1-38
+crates/blnk-tui/src/workspace_messages.rs
+  h_8d250db683f32f 1-117
+crates/blnk-tui/src/wrapping.rs
+  h_8d250db683f32f 1-1324
+docs/plans/blnk-transport-integration-plan.md
+  h_8d250db683f32f 1-852
+docs/source-trust-codex.md
+  h_8d250db683f32f 1-152
+flake.nix
+  h_8d250db683f32f 1-48
+specs/blnk-stream-protocol.md
+  h_8d250db683f32f 1-219
+specs/spec-tui.md
+  h_8d250db683f32f 1-717
+src/protocol/stream.rs
+  h_8d250db683f32f 1-299
+src/utils/hyperlinks.rs
+  h_8d250db683f32f 1-74
+src/utils/terminal_detection.rs
+  h_8d250db683f32f 1-167
+tools/argument-comment-lint/Cargo.toml
+  h_8d250db683f32f 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5b1fb7aef917474e651a9aa47f1c00e35ae147ec",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
