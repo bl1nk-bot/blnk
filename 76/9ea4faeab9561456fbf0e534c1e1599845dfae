@@ -1,0 +1,14 @@
+TODO.md
+  h_8d250db683f32f 8-11,19,27,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "769ea4faeab9561456fbf0e534c1e1599845dfae",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
