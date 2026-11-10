@@ -1,0 +1,14 @@
+src/signaling/orchestration.rs
+  h_8d250db683f32f 981-991
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cbf9521e8e4391172123168ebd9a9d1fa2455ee2",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
