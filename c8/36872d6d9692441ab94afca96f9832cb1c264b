@@ -1,0 +1,16 @@
+.cargo/audit.toml
+  h_8d250db683f32f 2-12
+.github/workflows/release-gate.yml
+  h_8d250db683f32f 103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c836872d6d9692441ab94afca96f9832cb1c264b",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
