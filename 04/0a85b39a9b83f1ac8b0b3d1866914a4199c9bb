@@ -1,0 +1,37 @@
+AGENTS.md
+  s_8ff5ced6f58140::t_1581d5dca747d4 11
+CLAUDE.md
+  s_8ff5ced6f58140::t_17e103f6599fbd 42-46
+docs/architecture.md
+  s_8ff5ced6f58140::t_3663c485d259ea 169-170
+docs/implementation-status.md
+  s_8ff5ced6f58140::t_b5253d328884e3 10,21
+.github/workflows/status-dashboard.yml
+  s_70fbbda2bead80::t_3421012185cbcf 50-80
+.vscode/settings.json
+  s_70fbbda2bead80::t_d52a82edbc334c 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "040a85b39a9b83f1ac8b0b3d1866914a4199c9bb",
+  "prompts": {},
+  "sessions": {
+    "s_70fbbda2bead80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a02c19-45e5-7f11-8352-2e4cb958047f",
+        "model": "unknown"
+      },
+      "human_author": "billlzzz18 <billlzzz1808@gmail.com>"
+    },
+    "s_8ff5ced6f58140": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0c86a50d-cfcb-4f76-829d-06785959b146",
+        "model": "gemini-3.8-flash-n"
+      },
+      "human_author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
