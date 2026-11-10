@@ -4,6 +4,14 @@
 
 ## Active
 
+### Next Session: NSH Modernization for `apps/blnk-tui`
+> **Specification**: อ่านคู่มือภารกิจฉบับเต็มที่ [`docs/next-session-plan.md`](file:///d:/01work/Active/orgs/bl1nk-bot/blnk/docs/next-session-plan.md) และแคตตาล็อกฟีเจอร์ที่ [`docs/tui-feature-inventory.md`](file:///d:/01work/Active/orgs/bl1nk-bot/blnk/docs/tui-feature-inventory.md)
+- [ ] **Step 1**: ติดตั้ง/ผูก NSH crates (`nsh_core`, `nsh_base`) เข้ากับ Cargo workspace
+- [ ] **Step 2**: เลาะ stubs ใน Group 3 (`proto.rs`, `windows_console.rs`, `pets.rs`) แทนที่ด้วย NSH view/mobile abstractions
+- [ ] **Step 3**: รักษา Group 1 (18 unit tests, wrapping, width, color, shimmer, markdown) ห้ามตัดทิ้ง
+- [ ] **Step 4**: เชื่อมต่อ `TabBar`, `InputAccessoryView`, `BackHandler` และ Reactive signals
+- [ ] **Step 5**: ตรวจสอบความถูกต้องด้วย `cargo test --workspace` ทุกรอบ
+
 ### Release Gate (Issue #48)
 - Linux (`x86_64-unknown-linux-gnu`): `runner-tested` ✅ — CI passes, `scripts/release_gate.sh` produces tarball + SHA256SUMS
 - Windows (`x86_64-pc-windows-msvc`): `compile-verified` ✅ — CI build/test passes
