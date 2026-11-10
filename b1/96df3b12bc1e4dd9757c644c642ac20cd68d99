@@ -1,0 +1,26 @@
+.cargo/audit.toml
+  h_8d250db683f32f 1-2
+.github/workflows/ci.yml
+  h_8d250db683f32f 86
+.github/workflows/release-gate.yml
+  h_8d250db683f32f 73,103
+.github/workflows/release.yml
+  h_8d250db683f32f 104
+CHANGELOG.md
+  h_8d250db683f32f 8,13,15,19-20,46-48
+src/protocol/pairing.rs
+  h_8d250db683f32f 215-220,228-230
+src/signaling/orchestration.rs
+  h_8d250db683f32f 946,948,951,962,964,967,972-975,977,983,991,1003-1010,1012
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b196df3b12bc1e4dd9757c644c642ac20cd68d99",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
