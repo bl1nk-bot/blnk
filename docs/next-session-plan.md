@@ -96,3 +96,20 @@ fn sections() -> impl IntoElement {
 1. **ห้ามเดา ห้ามโกหก**: หากพบข้อผิดพลาดหรือทำอะไรไม่สำเร็จ ให้ยอมรับและรายงานทันที ห้ามแอบรัน tool ปกปิดความผิด
 2. **คำสั่งสั่งทำคือการยืนยันแล้ว**: ไม่ถามยืนยันซ้ำซ้อน 2-3 รอบ ลงมือปฏิบัติทันที
 3. **One Goal at a Time**: ทำทีละโมดูล ไม่แตกงานกระจัดกระจายจนพังทั้งระบบ
+
+---
+
+## 5. แผนที่การอ่านคู่มือเฉพาะทาง (Skill & Reference Navigation Map)
+> **กฎสำคัญสำหรับ Agent เซสชั่นถัดไป**: ห้ามอ่านทั้งโฟลเดอร์แบบเหวี่ยงแหเพื่อประหยัดโทเค็น ให้เปิดอ่านเฉพาะไฟล์และหัวข้อที่แมพไว้กับงานนั้นๆ โดยตรงเท่านั้น!
+
+| เนื้องานใน `apps/blnk-tui` / UI | สิ่งที่ต้องทำ | ไฟล์คู่มือการเขียนโค้ด (Coding Ref) | ไฟล์คู่มือการออกแบบ (Design Ref) |
+|---|---|---|---|
+| **A. Shell, Window & Root Setup** | สร้าง Root View, Window Frame, Lifecycle | `.agents/skills/gpui-kit/references/coding-guides.md`<br>↳ หัวข้อ: `## Bootstrap and root ownership` และ `## Choose the right unit`<br>↳ ตัวอย่าง: `.agents/skills/gpui-kit/references/recipes.md` | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Layout patterns` (Window chrome, Sidebars, Resizable regions) |
+| **B. Navigation & Tabs** | แถบสลับหน้า (Records, Stats, Terminal, Settings) | `.agents/skills/gpui-kit/references/conventions.md`<br>↳ หมวด: Tabs / Navigation component contract<br>↳ และ: `coding-guides.md` หัวข้อ `## Events, actions, and focus` | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Components and composition` และ `## Start from the task` |
+| **C. Terminal Buffer & Stream View** | สตรีมข้อความ PTY (Stream N), ANSI render, Log Viewer | `.agents/skills/gpui-kit/references/gpui/async.md`<br>↳ และ `coding-guides.md` หัวข้อ `## Async work and side effects` (`cx.spawn`, `Task`)<br>↳ และ `coding-guides.md` หัวข้อ `## Lists, tables, and large data` (`VirtualList`) | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Designing data-heavy interfaces` (Dense inspectors & Log views) |
+| **D. Records, Stats & Device Lists** | แสดงตารางอุปกรณ์, Session metadata, ประวัติการเชื่อมต่อ | `.agents/skills/gpui-kit/references/gpui/element-id.md`<br>↳ และ `coding-guides.md` หัวข้อ `## Stable identity` (ห้ามใช้ list index ทำ id) | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Designing data-heavy interfaces` (Tables, Lists, Empty states) |
+| **E. Dialog, Modal, Sheets & Prompts** | ยืนยัน PIN, แสดง SAS code, Modal แจ้งเตือน | `.agents/skills/gpui-kit/references/gpui/focus-handle.md`<br>↳ และ `coding-guides.md` หัวข้อ `## Events, actions, and focus` | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Feedback and overlays` (Escape dismiss, Focus trap, Dialog vs Sheet) |
+| **F. Themes & Color Palette** | เชื่อม terminal palette กับ Theme tokens | `.agents/skills/gpui-kit/references/coding-guides.md`<br>↳ หัวข้อ: `## Theme and styling` (`cx.theme()`, semantic tokens ห้ามใช้ raw hex) | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Visual language` (Color, Typography, Density) |
+| **G. UI Integration Testing** | เขียนชุดทดสอบ UI component | `.agents/skills/gpui-kit/references/gpui/test.md`<br>↳ และ `.agents/skills/gpui-kit/references/gpui/test-reference.md` (`#[gpui_kit::test]`, `TestAppContext`) | `.agents/skills/gpui-kit-design-guides/references/design-guides.md`<br>↳ หัวข้อ: `## Design review checklist` |
+
+
