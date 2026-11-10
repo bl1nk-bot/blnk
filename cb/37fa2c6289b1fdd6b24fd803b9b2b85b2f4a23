@@ -1,0 +1,33 @@
+AGENTS.md
+  s_8ff5ced6f58140::t_3e67308505b8fb 5,11,35-41
+CLAUDE.md
+  s_8ff5ced6f58140::t_79e24f4770db01 72-80,85,97-106
+docs/architecture.md
+  s_8ff5ced6f58140::t_45c091f30a2d79 17,172
+scripts/release_gate.sh
+  s_70fbbda2bead80::t_21f9844cc9b21c 2-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cb37fa2c6289b1fdd6b24fd803b9b2b85b2f4a23",
+  "prompts": {},
+  "sessions": {
+    "s_70fbbda2bead80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a02c19-45e5-7f11-8352-2e4cb958047f",
+        "model": "unknown"
+      },
+      "human_author": "billlzzz18 <billlzzz1808@gmail.com>"
+    },
+    "s_8ff5ced6f58140": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0c86a50d-cfcb-4f76-829d-06785959b146",
+        "model": "gemini-3.8-flash-n"
+      },
+      "human_author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
