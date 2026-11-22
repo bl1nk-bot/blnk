@@ -1,0 +1,188 @@
+.agents/skills/gpui-kit-design-guides/SKILL.md
+  h_8d250db683f32f 1-60
+.agents/skills/gpui-kit-design-guides/references/design-guides.md
+  h_8d250db683f32f 1-969
+.agents/skills/gpui-kit/SKILL.md
+  h_8d250db683f32f 1-279
+.agents/skills/gpui-kit/references/coding-guides.md
+  h_8d250db683f32f 1-911
+.agents/skills/gpui-kit/references/conventions.md
+  h_8d250db683f32f 1-68
+.agents/skills/gpui-kit/references/gpui/action.md
+  h_8d250db683f32f 1-208
+.agents/skills/gpui-kit/references/gpui/async.md
+  h_8d250db683f32f 1-225
+.agents/skills/gpui-kit/references/gpui/context.md
+  h_8d250db683f32f 1-258
+.agents/skills/gpui-kit/references/gpui/element-advanced.md
+  h_8d250db683f32f 1-705
+.agents/skills/gpui-kit/references/gpui/element-api.md
+  h_8d250db683f32f 1-477
+.agents/skills/gpui-kit/references/gpui/element-best-practices.md
+  h_8d250db683f32f 1-546
+.agents/skills/gpui-kit/references/gpui/element-examples.md
+  h_8d250db683f32f 1-632
+.agents/skills/gpui-kit/references/gpui/element-id.md
+  h_8d250db683f32f 1-95
+.agents/skills/gpui-kit/references/gpui/element-patterns.md
+  h_8d250db683f32f 1-509
+.agents/skills/gpui-kit/references/gpui/element.md
+  h_8d250db683f32f 1-107
+.agents/skills/gpui-kit/references/gpui/entity-advanced.md
+  h_8d250db683f32f 1-528
+.agents/skills/gpui-kit/references/gpui/entity-api.md
+  h_8d250db683f32f 1-382
+.agents/skills/gpui-kit/references/gpui/entity-best-practices.md
+  h_8d250db683f32f 1-537
+.agents/skills/gpui-kit/references/gpui/entity-patterns.md
+  h_8d250db683f32f 1-577
+.agents/skills/gpui-kit/references/gpui/entity.md
+  h_8d250db683f32f 1-218
+.agents/skills/gpui-kit/references/gpui/event.md
+  h_8d250db683f32f 1-238
+.agents/skills/gpui-kit/references/gpui/focus-handle.md
+  h_8d250db683f32f 1-264
+.agents/skills/gpui-kit/references/gpui/global.md
+  h_8d250db683f32f 1-196
+.agents/skills/gpui-kit/references/gpui/layout-style.md
+  h_8d250db683f32f 1-280
+.agents/skills/gpui-kit/references/gpui/test-examples.md
+  h_8d250db683f32f 1-176
+.agents/skills/gpui-kit/references/gpui/test-reference.md
+  h_8d250db683f32f 1-624
+.agents/skills/gpui-kit/references/gpui/test.md
+  h_8d250db683f32f 1-358
+.agents/skills/gpui-kit/references/recipes.md
+  h_8d250db683f32f 1-131
+.agents/skills/gpui-kit/references/usage.md
+  h_8d250db683f32f 1-405
+.claude/skills/gpui-kit-design-guides/SKILL.md
+  h_8d250db683f32f 1-60
+.claude/skills/gpui-kit-design-guides/references/design-guides.md
+  h_8d250db683f32f 1-969
+.claude/skills/gpui-kit/SKILL.md
+  h_8d250db683f32f 1-279
+.claude/skills/gpui-kit/references/coding-guides.md
+  h_8d250db683f32f 1-911
+.claude/skills/gpui-kit/references/conventions.md
+  h_8d250db683f32f 1-68
+.claude/skills/gpui-kit/references/gpui/action.md
+  h_8d250db683f32f 1-208
+.claude/skills/gpui-kit/references/gpui/async.md
+  h_8d250db683f32f 1-225
+.claude/skills/gpui-kit/references/gpui/context.md
+  h_8d250db683f32f 1-258
+.claude/skills/gpui-kit/references/gpui/element-advanced.md
+  h_8d250db683f32f 1-705
+.claude/skills/gpui-kit/references/gpui/element-api.md
+  h_8d250db683f32f 1-477
+.claude/skills/gpui-kit/references/gpui/element-best-practices.md
+  h_8d250db683f32f 1-546
+.claude/skills/gpui-kit/references/gpui/element-examples.md
+  h_8d250db683f32f 1-632
+.claude/skills/gpui-kit/references/gpui/element-id.md
+  h_8d250db683f32f 1-95
+.claude/skills/gpui-kit/references/gpui/element-patterns.md
+  h_8d250db683f32f 1-509
+.claude/skills/gpui-kit/references/gpui/element.md
+  h_8d250db683f32f 1-107
+.claude/skills/gpui-kit/references/gpui/entity-advanced.md
+  h_8d250db683f32f 1-528
+.claude/skills/gpui-kit/references/gpui/entity-api.md
+  h_8d250db683f32f 1-382
+.claude/skills/gpui-kit/references/gpui/entity-best-practices.md
+  h_8d250db683f32f 1-537
+.claude/skills/gpui-kit/references/gpui/entity-patterns.md
+  h_8d250db683f32f 1-577
+.claude/skills/gpui-kit/references/gpui/entity.md
+  h_8d250db683f32f 1-218
+.claude/skills/gpui-kit/references/gpui/event.md
+  h_8d250db683f32f 1-238
+.claude/skills/gpui-kit/references/gpui/focus-handle.md
+  h_8d250db683f32f 1-264
+.claude/skills/gpui-kit/references/gpui/global.md
+  h_8d250db683f32f 1-196
+.claude/skills/gpui-kit/references/gpui/layout-style.md
+  h_8d250db683f32f 1-280
+.claude/skills/gpui-kit/references/gpui/test-examples.md
+  h_8d250db683f32f 1-176
+.claude/skills/gpui-kit/references/gpui/test-reference.md
+  h_8d250db683f32f 1-624
+.claude/skills/gpui-kit/references/gpui/test.md
+  h_8d250db683f32f 1-358
+.claude/skills/gpui-kit/references/recipes.md
+  h_8d250db683f32f 1-131
+.claude/skills/gpui-kit/references/usage.md
+  h_8d250db683f32f 1-405
+.hermes/skills/gpui-kit-design-guides/SKILL.md
+  h_8d250db683f32f 1-60
+.hermes/skills/gpui-kit-design-guides/references/design-guides.md
+  h_8d250db683f32f 1-969
+.hermes/skills/gpui-kit/SKILL.md
+  h_8d250db683f32f 1-279
+.hermes/skills/gpui-kit/references/coding-guides.md
+  h_8d250db683f32f 1-911
+.hermes/skills/gpui-kit/references/conventions.md
+  h_8d250db683f32f 1-68
+.hermes/skills/gpui-kit/references/gpui/action.md
+  h_8d250db683f32f 1-208
+.hermes/skills/gpui-kit/references/gpui/async.md
+  h_8d250db683f32f 1-225
+.hermes/skills/gpui-kit/references/gpui/context.md
+  h_8d250db683f32f 1-258
+.hermes/skills/gpui-kit/references/gpui/element-advanced.md
+  h_8d250db683f32f 1-705
+.hermes/skills/gpui-kit/references/gpui/element-api.md
+  h_8d250db683f32f 1-477
+.hermes/skills/gpui-kit/references/gpui/element-best-practices.md
+  h_8d250db683f32f 1-546
+.hermes/skills/gpui-kit/references/gpui/element-examples.md
+  h_8d250db683f32f 1-632
+.hermes/skills/gpui-kit/references/gpui/element-id.md
+  h_8d250db683f32f 1-95
+.hermes/skills/gpui-kit/references/gpui/element-patterns.md
+  h_8d250db683f32f 1-509
+.hermes/skills/gpui-kit/references/gpui/element.md
+  h_8d250db683f32f 1-107
+.hermes/skills/gpui-kit/references/gpui/entity-advanced.md
+  h_8d250db683f32f 1-528
+.hermes/skills/gpui-kit/references/gpui/entity-api.md
+  h_8d250db683f32f 1-382
+.hermes/skills/gpui-kit/references/gpui/entity-best-practices.md
+  h_8d250db683f32f 1-537
+.hermes/skills/gpui-kit/references/gpui/entity-patterns.md
+  h_8d250db683f32f 1-577
+.hermes/skills/gpui-kit/references/gpui/entity.md
+  h_8d250db683f32f 1-218
+.hermes/skills/gpui-kit/references/gpui/event.md
+  h_8d250db683f32f 1-238
+.hermes/skills/gpui-kit/references/gpui/focus-handle.md
+  h_8d250db683f32f 1-264
+.hermes/skills/gpui-kit/references/gpui/global.md
+  h_8d250db683f32f 1-196
+.hermes/skills/gpui-kit/references/gpui/layout-style.md
+  h_8d250db683f32f 1-280
+.hermes/skills/gpui-kit/references/gpui/test-examples.md
+  h_8d250db683f32f 1-176
+.hermes/skills/gpui-kit/references/gpui/test-reference.md
+  h_8d250db683f32f 1-624
+.hermes/skills/gpui-kit/references/gpui/test.md
+  h_8d250db683f32f 1-358
+.hermes/skills/gpui-kit/references/recipes.md
+  h_8d250db683f32f 1-131
+.hermes/skills/gpui-kit/references/usage.md
+  h_8d250db683f32f 1-405
+skills-lock.json
+  h_8d250db683f32f 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "afec4d00653271f6b26213f676507d745432a8a8",
+  "prompts": {},
+  "humans": {
+    "h_8d250db683f32f": {
+      "author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
