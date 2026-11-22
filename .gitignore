@@ -28,3 +28,7 @@ Thumbs.db
 
 # Benchmarks
 /benches/target/
+
+# Python tooling
+__pycache__/
+*.pyc

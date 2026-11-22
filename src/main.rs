@@ -10,7 +10,8 @@ use blnk::signaling::orchestration::{
     run_shell_client, serve_session_with_shutdown,
 };
 use blnk::stream::shell::ShellCommand;
-use blnk::telemetry::braintrust::{BraintrustExporter, SpanKind, TelemetrySpan};
+use blnk::telemetry::langfuse::LangfuseExporter;
+use blnk::telemetry::{SpanKind, TelemetrySpan};
 use blnk::web::{BrowserControlConfig, BrowserControlServer};
 use clap::{Parser, Subcommand};
 use std::net::SocketAddr;
@@ -334,15 +335,15 @@ async fn run_cp(args: CpArgs) -> Result<()> {
     .await
 }
 
-/// Build the Braintrust exporter when telemetry is configured.
-fn load_telemetry() -> anyhow::Result<Option<BraintrustExporter>> {
-    BraintrustExporter::from_env().context("init braintrust telemetry")
+/// Build the Langfuse exporter when telemetry is configured.
+fn load_telemetry() -> anyhow::Result<Option<LangfuseExporter>> {
+    LangfuseExporter::from_env().context("init langfuse telemetry")
 }
 
 /// Export one session-level span, then forward the original outcome.
 /// Telemetry failures never change the command result.
 async fn export_session_span(
-    telemetry: Option<&BraintrustExporter>,
+    telemetry: Option<&LangfuseExporter>,
     name: &str,
     kind: SpanKind,
     session_id: &str,

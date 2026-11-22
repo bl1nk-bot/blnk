@@ -4,6 +4,13 @@
 
 # Changelog
 
+## [Unreleased]
+
+- feat(telemetry): replace the Braintrust OTLP exporter with a Langfuse exporter
+    - `src/telemetry/langfuse.rs` exports session spans to Langfuse over OTLP/HTTP (JSON) with HTTP Basic auth and the `x-langfuse-ingestion-version: 4` header
+    - span attributes are mapped into the `langfuse.*` namespace so `sessionId`, `environment`, and `tags` are filterable per observation
+    - the span model moves to `src/telemetry/mod.rs`; the Braintrust exporter and its docs are removed
+
 ## [0.2.19] — PR #147
 
 - fix(security): sanitize FTS5 search query input in SqliteStore

@@ -318,6 +318,8 @@ logic หลักของ protocol, signaling, session, stream ควรเป
 - input validation ต้องเข้ม — `ProxyPolicy::deny_by_default` ปฏิเสธ credentials/fragment/unsupported scheme และตรวจ private/loopback/link-local/multicast/reserved/documentation/IPv4-mapped IPv6
 - protocol decoding ต้อง fail safe — `Frame::decode` ตรวจ consumed length ตรง payload; SWSP error map ไปยัง `BlnkError::Protocol` โดยไม่ทำให้ process crash
 - web layer บังคับใช้ exact Origin check, HttpOnly/SameSite=Strict cookie, CSRF token และ bounded body/session/rate/frame/TTL
+- telemetry credential ต้องมาจาก environment เท่านั้น — `LANGFUSE_PUBLIC_KEY` / `LANGFUSE_SECRET_KEY` ไม่ถูก persist ลง disk และไม่ถูก log; `LangfuseExporter` redact authorization header ใน `Debug` output
+- telemetry ต้อง fail-open — export failure ถูก log ที่ `warn` และไม่เปลี่ยน exit code ของคำสั่ง
 
 ---
 
