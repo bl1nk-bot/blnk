@@ -1,57 +1,105 @@
-name: Feature
-description: เสนอความสามารถใหม่หรือการพัฒนางานที่ยังไม่มีในระบบ
-title: "[Feature]: "
-labels:
-  - feat
+name: Feature / Task / Chore
+description: เพิ่มความสามารถใหม่ หรืองานเทคนิคที่ไม่ใช่ฟีเจอร์
+title: "[Feature] "
+labels: ["status:backlog"]
 body:
-  - type: markdown
+  - type: dropdown
+    id: type
     attributes:
-      value: |
-        ขอบคุณสำหรับข้อเสนอ กรุณาอธิบายปัญหาและผลลัพธ์ที่ต้องการให้ชัดเจน โดยแยกสิ่งที่ต้องทำออกจากสิ่งที่ยังไม่อยู่ในขอบเขต
+      label: ประเภทงาน
+      options:
+        - Feature
+        - Task
+        - Chore
+    validations:
+      required: true
 
-  - type: textarea
-    id: problem
+  - type: dropdown
+    id: executor
     attributes:
-      label: ปัญหาหรือความต้องการ
-      description: อธิบายว่าปัญหาใดที่ต้องการแก้ หรือผู้ใช้ต้องการทำอะไร
-      placeholder: อธิบายบริบทและเหตุผลของความต้องการนี้
+      label: author
+      options:
+        - agent-ready
+        - human-only
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: workload
+      options:
+        - size-s
+        - size-m
+        - size-l
+        - size-xl
+        - size-xxl
     validations:
       required: true
 
   - type: textarea
-    id: proposal
+    id: context
     attributes:
-      label: แนวทางที่เสนอ
-      description: อธิบายพฤติกรรมหรือความสามารถที่ต้องการ โดยไม่จำเป็นต้องกำหนด implementation ละเอียด
-      placeholder: อธิบาย flow, input, output และข้อจำกัดที่คาดหวัง
+      label: บริบท
+      description: ทำไมต้องทำ แก้ปัญหาอะไร สำหรับใคร
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope-in
+    attributes:
+      label: อยู่ในขอบเขต
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope-out
+    attributes:
+      label: นอกขอบเขต
     validations:
       required: true
 
   - type: textarea
     id: acceptance
     attributes:
-      label: Acceptance criteria
-      description: ระบุเงื่อนไขที่ใช้ตรวจว่างานเสร็จและทดสอบได้
-      placeholder: |
-        - [ ] กรณีใช้งานหลักผ่าน
-        - [ ] กรณีผิดพลาดและขอบเขตจำกัดมีการทดสอบ
-        - [ ] เอกสารที่เกี่ยวข้องได้รับการอัปเดต
+      label: เกณฑ์ยอมรับ (Acceptance Criteria)
+      description: เขียนเป็นรายการที่วัดได้ เช่น "- [ ] ผู้ใช้เข้าสู่ระบบด้วย Google ได้"
+      value: |
+        - [ ]
     validations:
       required: true
 
   - type: textarea
-    id: dependencies
+    id: related-files
     attributes:
-      label: Dependency และสิ่งที่ไม่อยู่ในขอบเขต
-      description: ระบุ Issue/PR ที่ต้องทำก่อน รวมถึง non-goals เพื่อป้องกัน scope creep
-      placeholder: "เช่น Depends-on: #123 หรือ ระบุว่ายังไม่รองรับ platform ใด"
-    validations:
-      required: false
+      label: ไฟล์ที่เกี่ยวข้อง
+      description: ระบุ path ของไฟล์หรือโมดูลที่เกี่ยวข้อง หรือเว้นว่างถ้าไม่มี
 
   - type: textarea
-    id: additional-context
+    id: decisions
     attributes:
-      label: ข้อมูลเพิ่มเติม
-      description: แนบตัวอย่าง, wire fixture, ภาพประกอบ หรือ reference ที่ช่วยให้ตรวจสอบได้
-    validations:
-      required: false
+      label: การตัดสินใจที่เกี่ยวข้อง (CONTEXT.md)
+      description: อ้างหัวข้อ ADR ที่เกี่ยวข้อง หรือเว้นว่างถ้าไม่มี
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: การพึ่งพา
+      description: ลิงก์ Issue ที่ต้องเสร็จก่อน หรือเว้นว่างถ้าไม่มี
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: ข้อจำกัด
+      description: เวลา ความปลอดภัย หรือประสิทธิภาพ
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: การตรวจสอบก่อนปิดงาน
+      options:
+        - label: เทสผ่านทั้งหมด
+          required: true
+        - label: lint ผ่าน
+          required: true
+        - label: อัปเดต CONTEXT.md แล้ว (ถ้ามีการเปลี่ยนแปลงข้อตกลงหรือโครงสร้าง)
