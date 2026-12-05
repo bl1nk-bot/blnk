@@ -214,8 +214,12 @@ impl ShellPolicy {
             self.root_dir.join(&command.cwd)
         };
 
-        let canonical_root = std::fs::canonicalize(&self.root_dir).map_err(BlnkError::Io)?;
-        let canonical_cwd = std::fs::canonicalize(&cwd).map_err(BlnkError::Io)?;
+        // `dunce::canonicalize` strips the Windows `\\?\` verbatim prefix that
+        // `std::fs::canonicalize` returns, so the containment check below and
+        // the `current_dir` handed to the spawned process always name the same
+        // directory. See STYLE.md, "No raw canonicalize()".
+        let canonical_root = dunce::canonicalize(&self.root_dir).map_err(BlnkError::Io)?;
+        let canonical_cwd = dunce::canonicalize(&cwd).map_err(BlnkError::Io)?;
         if !canonical_cwd.starts_with(&canonical_root) || !canonical_cwd.is_dir() {
             return Err(BlnkError::Stream(
                 "shell working directory escapes policy root".into(),
@@ -554,6 +558,29 @@ mod tests {
                 .validate(&ShellCommand::new(shell_program()).cwd("../outside"))
                 .is_err()
         );
+    }
+
+    #[test]
+    fn validated_cwd_is_resolved_without_windows_verbatim_prefix() {
+        let root = std::env::temp_dir().join("blnk-shell-policy-root");
+        let nested = root.join("work");
+        std::fs::create_dir_all(&nested).expect("policy root");
+
+        let policy = ShellPolicy::new(&root)
+            .expect("temp root")
+            .allow_program(shell_program());
+        let resolved = policy
+            .validate(&ShellCommand::new(shell_program()).cwd("work"))
+            .expect("nested working directory should validate");
+
+        assert!(resolved.starts_with(dunce::canonicalize(&root).expect("canonical root")));
+        assert!(resolved.is_dir());
+
+        // A Windows verbatim path (`\\?\C:\...`) must never reach the caller:
+        // it does not survive `starts_with` comparisons against a plain path and
+        // it is not a usable `current_dir` for the spawned process.
+        let rendered = resolved.to_string_lossy();
+        assert!(!rendered.starts_with(r"\\?\"));
     }
 
     #[test]
