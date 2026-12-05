@@ -1,0 +1,29 @@
+.jules/sentinel-history.jsonl
+  s_e04e260e05e219::t_fd1361e38a3d9b 20
+Cargo.toml
+  s_e04e260e05e219::t_aa2d7aa718ea9b 88
+  s_e04e260e05e219::t_fa174881a1b2ff 9
+src/stream/shell.rs
+  s_e04e260e05e219::t_80944d35253efd 217-222,563
+  s_e04e260e05e219::t_734dad9ad3f8b7 564-585
+Cargo.lock
+  s_e04e260e05e219::t_2f5244f9d0eb80 371,382,414
+CHANGELOG.md
+  s_e04e260e05e219::t_8a0ee60b0f9410 14-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "af71173a4c3acd162c5f2dd9199c3e3714f28e58",
+  "prompts": {},
+  "sessions": {
+    "s_e04e260e05e219": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "af7d2625-2d9e-4878-b9c8-144556f97567",
+        "model": "default"
+      },
+      "human_author": "billlzzz18 <billlzzz1808@gmail.com>"
+    }
+  }
+}
