@@ -368,7 +368,7 @@ dependencies = [
 
 [[package]]
 name = "blnk"
-version = "0.2.20"
+version = "0.2.21"
 dependencies = [
  "anyhow",
  "async-channel",
@@ -379,6 +379,7 @@ dependencies = [
  "chacha20poly1305",
  "clap",
  "config",
+ "dunce",
  "futures",
  "getrandom 0.4.3",
  "http",
@@ -410,7 +411,7 @@ dependencies = [
 
 [[package]]
 name = "blnk-tui"
-version = "0.2.20"
+version = "0.2.21"
 dependencies = [
  "crossterm",
  "pulldown-cmark",

@@ -11,6 +11,14 @@
     - span attributes are mapped into the `langfuse.*` namespace so `sessionId`, `environment`, and `tags` are filterable per observation
     - the span model moves to `src/telemetry/mod.rs`; the Braintrust exporter and its docs are removed
 
+## [0.2.21] — PR #175
+
+- fix(shell): resolve shell policy paths without the Windows verbatim prefix
+    - `ShellPolicy::validate` uses `dunce::canonicalize` instead of `std::fs::canonicalize`, per the STYLE.md rule "No raw canonicalize()"
+    - the containment check and the `current_dir` handed to the spawned process now name the same directory on Windows
+    - `dunce` is added as a dependency
+
+
 ## [0.2.20] — PR #174
 
 - fix(config): redact PIN and bootstrap token in CLI args Debug formatting
