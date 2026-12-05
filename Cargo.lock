@@ -368,7 +368,7 @@ dependencies = [
 
 [[package]]
 name = "blnk"
-version = "0.2.19"
+version = "0.2.20"
 dependencies = [
  "anyhow",
  "async-channel",
@@ -410,7 +410,7 @@ dependencies = [
 
 [[package]]
 name = "blnk-tui"
-version = "0.2.19"
+version = "0.2.20"
 dependencies = [
  "crossterm",
  "pulldown-cmark",

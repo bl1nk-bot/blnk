@@ -11,6 +11,14 @@
     - span attributes are mapped into the `langfuse.*` namespace so `sessionId`, `environment`, and `tags` are filterable per observation
     - the span model moves to `src/telemetry/mod.rs`; the Braintrust exporter and its docs are removed
 
+## [0.2.20] — PR #174
+
+- fix(config): redact PIN and bootstrap token in CLI args Debug formatting
+    - `ServeArgs`, `ConnectArgs`, and `CpArgs` print `pin` as `[REDACTED]`
+    - `WebArgs` prints `bootstrap_token` as `[REDACTED]`
+    - custom `Debug` implementations keep PIN and bootstrap tokens out of log output
+
+
 ## [0.2.19] — PR #147
 
 - fix(security): sanitize FTS5 search query input in SqliteStore
