@@ -32,3 +32,6 @@ Thumbs.db
 # Python tooling
 __pycache__/
 *.pyc
+
+# ค่าเฉพาะเครื่องและ key ของ Claude Code
+.claude/settings.local.json
