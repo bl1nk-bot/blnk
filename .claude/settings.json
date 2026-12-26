@@ -1,7 +1,6 @@
 {
   "effortLevel": "medium",
   "env": {
-    "ANTHROPIC_API_KEY": "sk-8f10d362a036da41-4pcjre-1b7514cf",
     "ANTHROPIC_BASE_URL": "http://127.0.0.1:20128/v1",
     "ANTHROPIC_MODEL": "ag3.8-xmtp2.5-ocmuse1.3-krclaudesonnet-5a",
     "CLAUDE_CODE_SUBAGENT_MODEL": "xmtp/mimo-v2.5[1M]"
