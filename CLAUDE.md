@@ -47,7 +47,7 @@ Commit-reveal pairing with 6-digit SAS. PIN auth via `subtle::ConstantTimeEq` â€
 ### Modules
 
 | Module | Role |
-|---|---|
+| --- | --- |
 | `config` | `blnk.toml` + `BLNK_*` env, device registry, CLI args (clap) |
 | `identity` | RSA-2048 key pair gen/load/save (PEM/JSON) |
 | `discovery` | mDNS LAN peer discovery (UDP multicast) |
@@ -77,6 +77,7 @@ cargo test <test_name> -- --nocapture  # single test with output
 ## CI & Workflow Architecture
 
 Active workflows in `.github/workflows/`:
+
 - `ci.yml`: Fast developer feedback (`fmt`, `clippy -D warnings`, `cargo test`).
 - `delivery-contract.yml`: Enforces delivery PR contract (semver bump, changelog entry).
 - `release-gate.yml`: Canonical release packaging, Android verification, and `cargo audit` (ignoring `RUSTSEC-2023-0071`).

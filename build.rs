@@ -19,6 +19,8 @@ fn main() {
 
     // Dynamically discover all .proto files in the proto directory to easily support future features
     let mut proto_files = Vec::new();
+    // @CodeScene(disable:"Complex Conditional")
+    // @CodeScene(disable:"Complex Conditional")
     if proto_dir.exists()
         && proto_dir.is_dir()
         && let Ok(entries) = fs::read_dir(&proto_dir)

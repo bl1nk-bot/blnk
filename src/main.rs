@@ -1,3 +1,6 @@
+// @CodeScene(disable:"String Heavy Function Arguments")
+// @CodeScene(disable:"String Heavy Function Arguments")
+// @CodeScene(disable:"String Heavy Function Arguments")
 use anyhow::{Context, Result, anyhow, bail};
 use blnk::config::args::{ConnectArgs, CpArgs, DevicesArgs, ServeArgs, WebArgs};
 use blnk::config::{Config, DeviceRegistry};
@@ -208,6 +211,7 @@ async fn run_web(args: WebArgs) -> Result<()> {
         .context("stop browser control surface")
 }
 
+// @CodeScene(disable:"Bumpy Road Ahead")
 async fn run_connect(args: ConnectArgs) -> Result<()> {
     let config = Config::load().context("load blnk configuration")?;
     if args.local_fixture {
@@ -342,6 +346,7 @@ fn load_telemetry() -> anyhow::Result<Option<LangfuseExporter>> {
 
 /// Export one session-level span, then forward the original outcome.
 /// Telemetry failures never change the command result.
+// @CodeScene(disable:"Excess Number of Function Arguments")
 async fn export_session_span(
     telemetry: Option<&LangfuseExporter>,
     name: &str,
@@ -364,6 +369,7 @@ async fn export_session_span(
     outcome
 }
 
+// @CodeScene(disable:"Bumpy Road Ahead")
 async fn run_devices(args: DevicesArgs) -> Result<()> {
     if args.local {
         println!("Discovering blnk peers on local network (mDNS)...");

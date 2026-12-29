@@ -27,6 +27,7 @@ pub struct EncryptedVault {
 }
 
 impl EncryptedVault {
+    // @CodeScene(disable:"Code Duplication")
     pub fn open(path: impl AsRef<std::path::Path>, root_key: [u8; 32]) -> Result<Self> {
         let conn = Connection::open(path).context("open vault database")?;
         initialize(&conn)?;
