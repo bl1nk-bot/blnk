@@ -1,3 +1,4 @@
+// @CodeScene(disable:"Primitive Obsession")
 //! Wire-frame encoding and decoding for pipe-based shell streams.
 
 use prost::Message;
@@ -6,8 +7,8 @@ use crate::proto_generated::stream as wire;
 use crate::protocol::swsp::{Frame, FrameFlags};
 use crate::utils::error::BlnkError;
 
-use super::StreamResult;
 use super::shell::ShellCommand;
+use super::StreamResult;
 
 /// A typed shell-stream frame directionally decoded by the caller.
 #[derive(Debug, Clone, PartialEq, Eq)]
