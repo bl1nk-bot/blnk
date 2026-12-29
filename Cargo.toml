@@ -2,7 +2,7 @@
 resolver = "2"
 members = [
     ".",
-    "apps/blnk-tui", "target/probe",
+    "apps/blnk-tui",
 ]
 
 [workspace.package]

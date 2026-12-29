@@ -6,6 +6,7 @@
 
 pub mod file;
 pub mod shell;
+pub mod shell_frame;
 
 pub mod proxy;
 pub mod proxy_handler;
