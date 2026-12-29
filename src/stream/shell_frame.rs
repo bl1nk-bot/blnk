@@ -7,8 +7,8 @@ use crate::proto_generated::stream as wire;
 use crate::protocol::swsp::{Frame, FrameFlags};
 use crate::utils::error::BlnkError;
 
-use super::shell::ShellCommand;
 use super::StreamResult;
+use super::shell::ShellCommand;
 
 /// A typed shell-stream frame directionally decoded by the caller.
 #[derive(Debug, Clone, PartialEq, Eq)]
