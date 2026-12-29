@@ -1,0 +1,21 @@
+query {
+  repository(owner: "bl1nk-bot", name: "blnk") {
+    pullRequest(number: 175) {
+      reviewThreads(first: 30) {
+        nodes {
+          id
+          isResolved
+          isOutdated
+          comments(first: 1) {
+            nodes {
+              author { login }
+              path
+              line
+              body
+            }
+          }
+        }
+      }
+    }
+  }
+}
